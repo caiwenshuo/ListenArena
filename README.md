@@ -19,7 +19,7 @@
 
 **ListenArena** compares how accurately speech-to-text models transcribe real conversations, how well they identify who said what, and how much time and money it takes to process an hour of audio.
 
-We built ListenArena after serving 117,363 users of our podcast app. A transcript can get every word right and still put a quote under the wrong name. That is why we measure both **how often models confuse speakers** and **how many words those mistakes affect**.
+Our podcast app has served 117,363 users and completed 23,249 transcriptions. We drew on that experience to select the metrics for ListenArena.
 
 [![ListenArena leaderboard comparing ten transcription models on reviewed WER, speaker attribution, processing time, cost and keyterm recall](assets/leaderboard.png)](https://listenarena.com/)
 
@@ -58,13 +58,17 @@ For the English benchmark, we combine transcripts from several models and check 
 | Metric | How we measure it | Better |
 | --- | --- | --- |
 | [Reviewed WER](https://listenarena.com/#methodology/wer) | Add up substitutions, deletions and insertions after review and divide by the total number of scored reference words. Equivalent spellings count as a match. | Lower |
-| [WDER](https://listenarena.com/#methodology/speaker-accuracy) | Match speakers one to one within each recording. Word diarization error rate is the share of correctly transcribed, aligned words with a reference speaker label that the model assigned to the wrong person. | Lower |
+| [WDER](https://listenarena.com/#methodology/speaker-accuracy) | Match speakers one to one within each recording. Among correctly transcribed words aligned to a labeled reference word, calculate the percentage assigned to the wrong speaker. | Lower |
 | [Speaker error spans / hr](https://listenarena.com/#methodology/speaker-errors) | Count each continuous stretch assigned to the wrong speaker once. Divide by scored audio hours, excluding ads and other unscored intervals. | Lower |
 | [Time / hr](https://listenarena.com/#methodology/speed) | Divide elapsed seconds from request to full transcript by the corresponding hours of audio. When we submit a URL, this includes the provider’s download time. | Lower |
 | [Cost / hr](https://listenarena.com/#methodology/cost) | Use actual charges when available and published rates otherwise. USD per hour includes transcription, diarization and applicable keyterm fees. | Lower |
 | [Keyterm recall](https://listenarena.com/#methodology/keyterms) | Measure how often names and technical terms supplied to the model appear correctly at the corresponding position in the transcript. | Higher |
 
-A model that confuses two speakers can mislabel entire passages in one recording and skew the mean across recordings. To reflect typical performance, we report the [median of each speaker metric](https://listenarena.com/#methodology/speaker-aggregation) separately. The Diarization view also shows the means.
+### Speaker attribution
+
+A transcript can get every word right and still attribute a quote to the wrong person. Mislabeling a brief interjection counts as one error span, as does mislabeling an entire three-minute passage. We report **speaker error spans per hour** to show how often these mix-ups occur and **word diarization error rate (WDER)** to show what share of words they affect.
+
+Confusing two speakers can lead a model to mislabel entire passages in a single recording, raising the mean WDER across recordings. To reflect typical performance, we report the [median of each speaker metric](https://listenarena.com/#methodology/speaker-aggregation) separately. The Diarization view also shows the means.
 
 [Read the full methodology](https://listenarena.com/#methodology)
 
