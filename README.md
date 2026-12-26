@@ -23,8 +23,6 @@ Our podcast app has served 117,363 users and completed 23,249 transcriptions. We
 
 [![ListenArena leaderboard comparing ten transcription models on reviewed WER, speaker attribution, processing time, cost and keyterm recall](assets/leaderboard.png)](https://listenarena.com/)
 
-*23 December 2026 · 10 models from 7 providers · [View current results](https://listenarena.com/)*
-
 ## Explore the benchmark
 
 | View | What to look for |

@@ -23,8 +23,6 @@
 
 [![ListenArena 排行榜对比十款模型的审核后词错率、说话人归属、转录耗时、费用和热词命中率](assets/leaderboard-zh.png)](https://listenarena.com/)
 
-*2026 年 12 月 23 日 · 7 家供应商 · 10 款模型 · [查看最新榜单](https://listenarena.com/)*
-
 ## 核心页面
 
 | 页面 | 用途 |
