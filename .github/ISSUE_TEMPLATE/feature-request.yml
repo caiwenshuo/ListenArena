@@ -1,0 +1,23 @@
+name: "Feature request · 功能建议"
+description: "Suggest a new view, filter, metric or comparison. 建议新的页面、筛选条件、指标或对比方式。"
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out credentials, private recordings and confidential transcripts.
+        这里的内容公开可见，请勿提交密钥、私人录音或保密逐字稿。
+  - type: textarea
+    id: use-case
+    attributes:
+      label: "What are you trying to compare? · 使用场景"
+      description: "Describe the decision you want the benchmark to support. 请说明希望榜单帮助你做什么决策。"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Proposed improvement · 改进建议"
+      description: "What would make this easier? 哪些改进能帮助你做出判断？"
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: "Model request · 推荐模型"
+description: "Suggest a speech-to-text model to benchmark. 推荐下一款参评模型。"
+title: "[Model] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out credentials, private recordings and confidential transcripts.
+        这里的内容公开可见，请勿提交密钥、私人录音或保密逐字稿。
+  - type: input
+    id: model
+    attributes:
+      label: "Provider and exact model name · 供应商和模型全名"
+      description: "Include the version or model ID if available. 请尽量写明版本或模型 ID。"
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: "Official documentation · 官方文档"
+      description: "Link to a public product or API page. 请提供公开的产品或 API 页面。"
+    validations:
+      required: false
+  - type: textarea
+    id: reason
+    attributes:
+      label: "Why test this model? · 推荐理由"
+      description: "Describe the scenario, language or feature you want to compare. 请说明希望比较的场景、语言或功能。"
+    validations:
+      required: true

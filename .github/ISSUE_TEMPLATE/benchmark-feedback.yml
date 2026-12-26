@@ -1,0 +1,30 @@
+name: "Benchmark feedback · 评测结果反馈"
+description: "Report a concern about a score, chart, price or method. 反馈指标、图表、价格或评测方法问题。"
+title: "[Results] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out credentials, private recordings and confidential transcripts.
+        这里的内容公开可见，请勿提交密钥、私人录音或保密逐字稿。
+  - type: input
+    id: result
+    attributes:
+      label: "Page, model and metric · 页面、模型和指标"
+      description: "Include a public link and the benchmark date if available. 请尽量提供公开链接和榜单日期。"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: "What did you notice? · 发现的问题"
+      description: "Include the value you saw and why you think it needs review. 请提供所见数值及需要复核的原因。"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "Supporting references · 补充依据"
+      description: "Public sources or steps to reproduce the discrepancy. 可附公开资料或复现步骤。"
+    validations:
+      required: false
