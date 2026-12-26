@@ -19,7 +19,7 @@
 
 **ListenArena** compares how accurately speech-to-text models transcribe real conversations, how well they identify who said what, and how much time and money it takes to process an hour of audio.
 
-Our podcast app has served 117,363 users and completed 23,249 transcriptions. We drew on that experience to select the metrics for ListenArena.
+Our podcast app has served 117,363 users and transcribed 23,249 hours of audio. We drew on that experience to select the metrics for ListenArena.
 
 [![ListenArena leaderboard comparing ten transcription models on reviewed WER, speaker attribution, processing time, cost and keyterm recall](assets/leaderboard.png)](https://listenarena.com/)
 
@@ -47,7 +47,7 @@ Our podcast app has served 117,363 users and completed 23,249 transcriptions. We
 | 25 Dec 2026 | [Scribe v3 vs. Voxtral Small 3.1 across five key metrics](https://listenarena.com/#blog/scribe-v3-vs-voxtral-small-3-1) | [English](articles/scribe-v3-vs-voxtral-small-3-1.md) · [中文](articles/scribe-v3-vs-voxtral-small-3-1.zh.md) |
 | 24 Dec 2026 | [Voxtral Small 3.1 ranks first in speaker accuracy](https://listenarena.com/#blog/voxtral-small-3-1-benchmark) | [English](articles/voxtral-small-3-1-benchmark.md) · [中文](articles/voxtral-small-3-1-benchmark.zh.md) |
 
-The GitHub editions include the original charts and results for each article. If the website opens the leaderboard, use the English or Chinese links above to read the full text here.
+The GitHub editions include the original charts and results for each article.
 
 ## Methodology
 

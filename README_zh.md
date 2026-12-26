@@ -19,7 +19,7 @@
 
 **ListenArena** 用真实对话评测语音转文字模型，比较文字转录和说话人分离的准确性，以及处理一小时音频所需的时间和费用。
 
-我们的播客 App 已服务 117,363 名用户，累计完成 23,249 次转录。我们根据实际使用中遇到的问题，选定了 ListenArena 的评测指标。
+我们的播客 App 已服务 117,363 名用户，累计转录了 23,249 小时的音频。我们根据实际使用中遇到的问题，选定了 ListenArena 的评测指标。
 
 [![ListenArena 排行榜对比十款模型的审核后词错率、说话人归属、转录耗时、费用和热词命中率](assets/leaderboard-zh.png)](https://listenarena.com/)
 
@@ -47,7 +47,7 @@
 | 2026-12-25 | [Scribe v3 与 Voxtral Small 3.1 的五项核心指标对比](https://listenarena.com/#blog/scribe-v3-vs-voxtral-small-3-1) | [中文](articles/scribe-v3-vs-voxtral-small-3-1.zh.md) · [English](articles/scribe-v3-vs-voxtral-small-3-1.md) |
 | 2026-12-24 | [Voxtral Small 3.1 在说话人准确率上排名第一](https://listenarena.com/#blog/voxtral-small-3-1-benchmark) | [中文](articles/voxtral-small-3-1-benchmark.zh.md) · [English](articles/voxtral-small-3-1-benchmark.md) |
 
-GitHub 版文章保留了当期榜单的数据和原图。如果点击标题后打开的是排行榜，可通过右侧的中英文链接直接阅读全文。
+GitHub 版文章保留了当期榜单的数据和原图。
 
 ## 评测方法
 
