@@ -21,7 +21,7 @@
 
 Our podcast app has served 117,363 users and transcribed 23,249 hours of audio. We drew on that experience to select the metrics for ListenArena.
 
-[![ListenArena leaderboard comparing ten transcription models on reviewed WER, speaker attribution, processing time, cost and keyterm recall](assets/leaderboard.png)](https://listenarena.com/)
+[![ListenArena leaderboard comparing eleven transcription models on reviewed WER, speaker attribution, processing time, cost and keyterm recall](assets/leaderboard.png)](https://listenarena.com/)
 
 ## Explore the benchmark
 
@@ -75,7 +75,7 @@ Confusing two speakers can lead a model to mislabel entire passages in a single 
 | Provider | Models |
 | --- | --- |
 | <img src="assets/providers/qwen.svg" width="22" alt=""> Alibaba Cloud | Qwen Audio 3.1 Flash |
-| <img src="assets/providers/assemblyai.svg" width="22" alt=""> AssemblyAI | Universal-2 · Universal-3.5 Pro |
+| <img src="assets/providers/assemblyai.svg" width="22" alt=""> AssemblyAI | Universal-2 · Universal-3.5 Pro · AssemblyAI-STT-3.7 |
 | <img src="assets/providers/deepgram.svg" width="22" alt=""> Deepgram | Nova-3 |
 | <img src="assets/providers/elevenlabs.svg" width="22" alt=""> ElevenLabs | Scribe v2 · Scribe v3 |
 | <img src="assets/providers/microsoft.svg" width="22" alt=""> Microsoft | MAI Transcribe 2.5 |

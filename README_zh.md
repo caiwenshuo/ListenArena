@@ -21,7 +21,7 @@
 
 我们的播客 App 已服务 117,363 名用户，累计转录了 23,249 小时的音频。我们根据实际使用中遇到的问题，选定了 ListenArena 的评测指标。
 
-[![ListenArena 排行榜对比十款模型的审核后词错率、说话人归属、转录耗时、费用和热词命中率](assets/leaderboard-zh.png)](https://listenarena.com/)
+[![ListenArena 排行榜对比十一款模型的审核后词错率、说话人归属、转录耗时、费用和热词命中率](assets/leaderboard-zh.png)](https://listenarena.com/)
 
 ## 核心页面
 
@@ -75,7 +75,7 @@ GitHub 版文章保留了当期榜单的数据和原图。
 | 供应商 | 模型 |
 | --- | --- |
 | <img src="assets/providers/qwen.svg" width="22" alt=""> Alibaba Cloud | Qwen Audio 3.1 Flash |
-| <img src="assets/providers/assemblyai.svg" width="22" alt=""> AssemblyAI | Universal-2 · Universal-3.5 Pro |
+| <img src="assets/providers/assemblyai.svg" width="22" alt=""> AssemblyAI | Universal-2 · Universal-3.5 Pro · AssemblyAI-STT-3.7 |
 | <img src="assets/providers/deepgram.svg" width="22" alt=""> Deepgram | Nova-3 |
 | <img src="assets/providers/elevenlabs.svg" width="22" alt=""> ElevenLabs | Scribe v2 · Scribe v3 |
 | <img src="assets/providers/microsoft.svg" width="22" alt=""> Microsoft | MAI Transcribe 2.5 |

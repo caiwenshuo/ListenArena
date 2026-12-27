@@ -1,6 +1,6 @@
 # Image credits
 
-The screenshots and charts use the [ListenArena](https://listenarena.com/) results from 23 December 2026. See the [Scribe v3 and Nova-3](https://listenarena.com/#blog/scribe-v3-vs-nova-3-diarization), [Scribe v3 and Voxtral](https://listenarena.com/#blog/scribe-v3-vs-voxtral-small-3-1) and [Voxtral Small 3.1](https://listenarena.com/#blog/voxtral-small-3-1-benchmark) articles for context.
+The leaderboard, diarization and cost screenshots reflect the [ListenArena](https://listenarena.com/) results from 26 December 2026. The article charts preserve the 23 December 2026 snapshot used in the [Scribe v3 and Nova-3](https://listenarena.com/#blog/scribe-v3-vs-nova-3-diarization), [Scribe v3 and Voxtral](https://listenarena.com/#blog/scribe-v3-vs-voxtral-small-3-1) and [Voxtral Small 3.1](https://listenarena.com/#blog/voxtral-small-3-1-benchmark) articles.
 
 ## Third-party artwork
 
