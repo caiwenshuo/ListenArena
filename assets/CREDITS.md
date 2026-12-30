@@ -4,7 +4,9 @@ The leaderboard, diarization and cost screenshots reflect the [ListenArena](http
 
 ## Third-party artwork
 
-Inter and Newsreader (SIL Open Font License). Deepgram icon from Simple Icons. Logos are trademarks of the respective owners. Other model icons from LobeHub Icons.
+Both READMEs use [Deepgram’s official icon](https://deepgram.com/icon.svg), contributed by [@paytonsessions](https://github.com/caiwenshuo/ListenArena/pull/1). The original Voxtral Small 3.1 charts use the earlier Deepgram icon from Simple Icons.
+
+Inter and Newsreader (SIL Open Font License). Logos are trademarks of the respective owners. Other model icons from LobeHub Icons.
 
 Copyright (c) 2023 LobeHub
 
